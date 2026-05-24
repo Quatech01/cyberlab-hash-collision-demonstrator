@@ -1,0 +1,12 @@
+{
+  "name": "hash-collision-server",
+  "version": "1.0.0",
+  "description": "Demo server for hash algorithm security comparison",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}

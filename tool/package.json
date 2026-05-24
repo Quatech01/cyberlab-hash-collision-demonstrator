@@ -1,0 +1,10 @@
+{
+  "name": "hash-collision-tool",
+  "version": "1.0.0",
+  "description": "Hash algorithm weakness analyzer",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {}
+}

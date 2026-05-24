@@ -1,0 +1,10 @@
+{
+  "name": "hash-collision-tests",
+  "version": "1.0.0",
+  "description": "Test suite for hash collision demonstrator",
+  "main": "test.js",
+  "scripts": {
+    "test": "node --test test.js"
+  },
+  "dependencies": {}
+}
